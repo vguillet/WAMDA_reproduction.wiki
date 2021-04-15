@@ -117,7 +117,6 @@ Upon completion of the first step, the F_S_i layers are frozen, and the Q_S_i la
 <img src="https://github.com/vguillet/WAMDA_reproduction/blob/main/Blog_images/FSi_DSi_model_summary.png" alt="drawing" width="300"/>
 
 -> todo: XAVIER - explain training process/parameters adopted
--> todo: XAVIER - insert model summary
 
 ### 3. Obtaining source relevance scores using F_S_i - D_S_i:
 Upon successfuly training the F_S_i - D_S_i, the D_S_i layers are finally frozen and an inference step is undertaken. The output of the model is then used in the equation shown below to obtain the source relevance scores which are recorded for subsequent use.
