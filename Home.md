@@ -1,4 +1,4 @@
-# Work Distribution (to exclude from blog)
+# Work Distribution (to exclude from blog but include in pdf)
 
 |                Section               | Author |
 |:------------------------------------:|:------:|
