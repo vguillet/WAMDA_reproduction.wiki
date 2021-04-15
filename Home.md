@@ -185,3 +185,6 @@ This aspect of the architecture is the most complex encountered, and as a result
 
 # Conclusion
 ->: XAVIER - todo add reproduction attempt conclusion
+
+# References
+Vaswani et al., ‘Attention Is All You Need’.
