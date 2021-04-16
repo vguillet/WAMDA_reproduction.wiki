@@ -1,4 +1,4 @@
-Victor Guillet - 4488636
+Victor Guillet - 4488636 - victor.guillet@protonmail.com
 
 Xavier Goby - 4488822
 
