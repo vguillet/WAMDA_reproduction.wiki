@@ -1,14 +1,3 @@
-# Work Distribution (to exclude from blog)
-
-|                Section               | Author |
-|:------------------------------------:|:------:|
-|             Introduction             |  Xavier Goby  |
-|            Reproduction approach     |  Victor Guillet  |
-|        Pre-adaptation Learning       |  Victor Guillet  |
-|                 WAMDA                |  Victor Guillet  |
-|   Reproduction attempt and Results   |  Xavier Goby  |
-|              Conclusion              |  Victor Guillet  |
-
 # Introduction
 
 With this blog post, we wish to discuss our recent experience in attempting to implement the research paper titled "WAMDA: Weighted Alignment of Sources for Multi-source Domain Adaptation" by
