@@ -1,15 +1,13 @@
-# Work Distribution (to exclude from blog but include in pdf)
+# Work Distribution (to exclude from blog)
 
 |                Section               | Author |
 |:------------------------------------:|:------:|
 |             Introduction             |  Xavier Goby  |
-|  Learning & The Distribution of Data |  Xavier Goby  |
-| Transfer Learning in Computer Vision |  Xavier Goby  |
-|            Paper approach            |  Victor Guillet  |
+|            Reproduction approach     |  Victor Guillet  |
 |        Pre-adaptation Learning       |  Victor Guillet  |
 |                 WAMDA                |  Victor Guillet  |
 |   Reproduction attempt and Results   |  Xavier Goby  |
-|              Conclusion              |  Xavier Goby  |
+|              Conclusion              |  Victor Guillet  |
 
 # Introduction
 
@@ -44,7 +42,7 @@ trained from scratch. Generally, basic CNNs used for image classification compri
 - "Convolutional base of the model": A series of pooling and convolution layers.
 - "Densely connected classifier": A fully-connected dense layer for classification.
 
-![Constituent components of a generic CNN network employed in computer vision Convolutional NeuralNetwork | Deep Learning by Swapna K E](https://github.com/vguillet/WAMDA_reproduction/blob/main/Blog_images/eg_cnn.png)<br>Constituent components of a
+![Constituent components of a generic CNN network employed in computer vision Convolutional NeuralNetwork | Deep Learning by Swapna K E](Blog_images/eg_cnn.png)<br>Constituent components of a
 generic CNN network employed in computer vision Convolutional NeuralNetwork | Deep Learning by Swapna K E
 
 **TO BE COMPLETED**
@@ -57,7 +55,7 @@ learned by the source domain data trained model.
 
 DA enables the learning of a mapping function, h, between (different) domains. When the target domain is unlabelled, the scenario is then what is called Unsupervised Domain Adaptation.
 
-# Paper approach
+# Reproduction approach
 
 The paper proposes an approach split into **two major sections**, which themselves involve a number of steps.
 
@@ -117,6 +115,7 @@ Upon completion of the first step, the F_S_i layers are frozen, and the Q_S_i la
 <img src="https://github.com/vguillet/WAMDA_reproduction/blob/main/Blog_images/FSi_DSi_model_summary.png" alt="drawing" width="300"/>
 
 -> todo: XAVIER - explain training process/parameters adopted
+-> todo: XAVIER - insert model summary
 
 ### 3. Obtaining source relevance scores using F_S_i - D_S_i:
 Upon successfuly training the F_S_i - D_S_i, the D_S_i layers are finally frozen and an inference step is undertaken. The output of the model is then used in the equation shown below to obtain the source relevance scores which are recorded for subsequent use.
@@ -183,7 +182,4 @@ This aspect of the architecture is the most complex encountered, and as a result
 ->: XAVIER - todo describe/explain results of reproduction
 
 # Conclusion
-->: XAVIER - todo add reproduction attempt conclusion
-
-# References
-Vaswani et al., ‘Attention Is All You Need’.
+To conclude, despite not succeeding in reproducing the paper in its entirety, the reproduction attempt has allowed for laying the foundations of future further attempts at implementing the WAMDA model. A complete and working implementation of the pre-adaptation learning step is now publicly available for building from, allowing for focusing future efforts on the WAMDA model itself. Further more, the model constructor was developed with the WAMDA model in mind, and as such a number of the basic subsequent layers are readily implemented, and simply require connecting up according to the described scheme in the paper. This blog post also recap some of the issues experiences during the reproduction attempt, and hopefully will enable more insight into this complex paper for future research.
